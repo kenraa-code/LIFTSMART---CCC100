@@ -25,6 +25,7 @@ How to Run
 5. Use the `-` / `+` buttons to choose your training days per week, then click any day box (`Mon–Sun`) to view exercises.
 
 Screenshot
+
 <img width="854" height="446" alt="image" src="https://github.com/user-attachments/assets/cf7ed0a0-f429-4bcf-b790-6a73ae32831b" />
 <img width="854" height="446" alt="image" src="https://github.com/user-attachments/assets/7fe3f6a4-01c7-46d2-a299-7a5408ea2daf" />
 <img width="853" height="451" alt="image" src="https://github.com/user-attachments/assets/c75274f2-7340-43e4-a9d7-4e98d822ace3" />
