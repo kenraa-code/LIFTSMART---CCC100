@@ -33,4 +33,4 @@ Screenshot
 <img width="854" height="446" alt="image" src="https://github.com/user-attachments/assets/5fe606c8-80f1-40cc-8e5d-7112ba64579e" />
 
 AI-Use Statement
-Coding was assisted by AI (for brainstorming the layout, UI structure, and spacing), though not fully dependent on it. All code, splits, exercises, and edge-case behaviors were reviewed, tested, and understood by both team members.
+Coding was assisted by AI (for brainstorming the layout, UI structure, and spacing), though not fully dependent on it. All code, splits, exercises, and edge-case behaviors were reviewed, tested, and made by both team members.
