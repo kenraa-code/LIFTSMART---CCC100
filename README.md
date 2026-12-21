@@ -20,7 +20,7 @@ Features
 How to Run
 1. Download or clone this repository.
 2. Open Processing 4.
-3. Go to File > Open... and select the `.pde` file inside the sketch folder.
+3. Go to File and select the `.pde` file inside the sketch folder.
 4. Click the Run button.
 5. Use the `-` / `+` buttons to choose your training days per week, then click any day box (`Mon–Sun`) to view exercises.
 
